@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "dev.renderdeck/renderdeck-mcp",
+  "description": "Zero-template visual rendering MCP server for generating LinkedIn PDF carousels, Instagram PNG slides, social preview cards, e-commerce product banners, and HTML-to-PNG/PDF assets.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/joelcmk/renderdeck-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://renderdeck.dev",
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://renderdeck.dev/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key from https://renderdeck.dev/dashboard (e.g. Bearer rd_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
